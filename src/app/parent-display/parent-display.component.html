@@ -1,0 +1,15 @@
+<!-- <p>parent-display works!</p> -->
+
+<div class="sevenSegment">
+    <div class="segment-a" [class.active]="segments.a"></div>
+    <div class="segment-b" [class.active]="segments.b"></div>
+    <div class="segment-c" [class.active]="segments.c"></div>
+    <div class="segment-d" [class.active]="segments.d"></div>
+    <div class="segment-e" [class.active]="segments.e"></div>
+    <div class="segment-f" [class.active]="segments.f"></div>
+    <div class="segment-g" [class.active]="segments.g"></div>
+</div>
+<app-child-controller 
+    (numberSelected)="DisplaySelectedNum($event)" 
+    (resetButton)="ResetDisplay()">
+</app-child-controller>

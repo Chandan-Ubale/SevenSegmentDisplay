@@ -1,0 +1,10 @@
+<!-- <p>child-controller works!</p> -->
+
+<div class="controler">
+    <div class="numbers-button">
+        <button *ngFor="let num of numbers" (click)="selectedNumber(num)">
+            {{num}}
+        </button>
+    </div>
+    <div class="reset" (click)="OnReset()">Reset</div>
+</div>

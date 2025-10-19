@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { ParentDisplayComponent } from './parent-display/parent-display.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [ParentDisplayComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
