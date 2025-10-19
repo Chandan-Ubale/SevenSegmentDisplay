@@ -1,4 +1,3 @@
-/* Container for the 7-segment digit */
 .sevenSegment {
   position: relative;
   width: 120px;
@@ -9,7 +8,6 @@
   padding: 10px;
 }
 
-/* Common segment style */
 [class^="segment-"] {
   position: absolute;
   background-color: #444; /* default off color (grey) */
@@ -17,13 +15,11 @@
   border-radius: 4px;
 }
 
-/* When a segment is active (on) */
 .active {
   background-color: red;
   box-shadow: 0 0 15px red;
 }
 
-/* Segment positions */
 .segment-a {
   top: 0;
   left: 20px;
