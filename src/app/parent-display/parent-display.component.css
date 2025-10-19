@@ -10,7 +10,7 @@
 
 [class^="segment-"] {
   position: absolute;
-  background-color: #444; /* default off color (grey) */
+  background-color: #444;
   transition: background-color 0.3s;
   border-radius: 4px;
 }
