@@ -1,15 +1,44 @@
 <!-- <p>parent-display works!</p> -->
 
 <div class="sevenSegment">
-    <div class="segment-a" [class.active]="segments.a"></div>
-    <div class="segment-b" [class.active]="segments.b"></div>
-    <div class="segment-c" [class.active]="segments.c"></div>
-    <div class="segment-d" [class.active]="segments.d"></div>
-    <div class="segment-e" [class.active]="segments.e"></div>
-    <div class="segment-f" [class.active]="segments.f"></div>
-    <div class="segment-g" [class.active]="segments.g"></div>
+  <div class="segment-a"
+       [class.active]="segments.a"
+       [ngStyle]="segments.a ? {'background-color': selectedColor, 'box-shadow': '0 0 15px ' + selectedColor} : {}">
+  </div>
+
+  <div class="segment-b"
+       [class.active]="segments.b"
+       [ngStyle]="segments.b ? {'background-color': selectedColor, 'box-shadow': '0 0 15px ' + selectedColor} : {}">
+  </div>
+
+  <div class="segment-c"
+       [class.active]="segments.c"
+       [ngStyle]="segments.c ? {'background-color': selectedColor, 'box-shadow': '0 0 15px ' + selectedColor} : {}">
+  </div>
+
+  <div class="segment-d"
+       [class.active]="segments.d"
+       [ngStyle]="segments.d ? {'background-color': selectedColor, 'box-shadow': '0 0 15px ' + selectedColor} : {}">
+  </div>
+
+  <div class="segment-e"
+       [class.active]="segments.e"
+       [ngStyle]="segments.e ? {'background-color': selectedColor, 'box-shadow': '0 0 15px ' + selectedColor} : {}">
+  </div>
+
+  <div class="segment-f"
+       [class.active]="segments.f"
+       [ngStyle]="segments.f ? {'background-color': selectedColor, 'box-shadow': '0 0 15px ' + selectedColor} : {}">
+  </div>
+
+  <div class="segment-g"
+       [class.active]="segments.g"
+       [ngStyle]="segments.g ? {'background-color': selectedColor, 'box-shadow': '0 0 15px ' + selectedColor} : {}">
+  </div>
 </div>
+
 <app-child-controller 
     (numberSelected)="DisplaySelectedNum($event)" 
-    (resetButton)="ResetDisplay()">
+    (resetButton)="ResetDisplay()"
+    (color)="DisplaySelectedColor($event)">
 </app-child-controller>
